@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "timestamp": "2026-11-28T09:45:29.783118",
+  "timestamp": "2026-11-28T19:30:15.696224",
   "source": "simulated",
   "products": [
     {
@@ -10,11 +10,11 @@
       "brand": "西部数据",
       "capacity": "4TB",
       "url": "https://item.jd.com/100012043938.html",
-      "price": 644.98,
-      "original_price": 822.16,
+      "price": 655.2,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": null
+      "coupon": 32.05,
+      "promotion": "满减活动"
     },
     {
       "id": "100008915038",
@@ -23,10 +23,10 @@
       "brand": "西部数据",
       "capacity": "2TB",
       "url": "https://item.jd.com/100008915038.html",
-      "price": 392.82,
+      "price": 383.05,
       "original_price": null,
       "in_stock": true,
-      "coupon": 13.97,
+      "coupon": null,
       "promotion": null
     },
     {
@@ -36,11 +36,11 @@
       "brand": "西部数据",
       "capacity": "6TB",
       "url": "https://item.jd.com/100012043934.html",
-      "price": 976.5,
-      "original_price": null,
+      "price": 978.99,
+      "original_price": 1191.58,
       "in_stock": true,
       "coupon": null,
-      "promotion": "会员专享价"
+      "promotion": null
     },
     {
       "id": "100098264478",
@@ -49,10 +49,10 @@
       "brand": "西部数据",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264478.html",
-      "price": 1411.07,
-      "original_price": 1768.72,
+      "price": 1453.52,
+      "original_price": 1662.47,
       "in_stock": true,
-      "coupon": 16.82,
+      "coupon": null,
       "promotion": null
     },
     {
@@ -62,7 +62,7 @@
       "brand": "西部数据",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345678.html",
-      "price": 2853.85,
+      "price": 2830.32,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
@@ -75,8 +75,8 @@
       "brand": "希捷",
       "capacity": "4TB",
       "url": "https://item.jd.com/100008915050.html",
-      "price": 652.02,
-      "original_price": 818.24,
+      "price": 664.38,
+      "original_price": 824.08,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -88,10 +88,10 @@
       "brand": "希捷",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264479.html",
-      "price": 1517.13,
-      "original_price": 1796.74,
+      "price": 1590.73,
+      "original_price": 2066.68,
       "in_stock": true,
-      "coupon": 24.7,
+      "coupon": null,
       "promotion": null
     },
     {
@@ -101,10 +101,10 @@
       "brand": "希捷",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345679.html",
-      "price": 2974.53,
-      "original_price": 3462.58,
+      "price": 2951.35,
+      "original_price": 3640.64,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 13.41,
       "promotion": null
     },
     {
@@ -114,7 +114,7 @@
       "brand": "三星",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043960.html",
-      "price": 845.55,
+      "price": 839.67,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
@@ -127,9 +127,9 @@
       "brand": "三星",
       "capacity": "2TB",
       "url": "https://item.jd.com/100012043962.html",
-      "price": 1586.99,
-      "original_price": 1958.44,
-      "in_stock": true,
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
       "coupon": null,
       "promotion": null
     },
@@ -140,11 +140,11 @@
       "brand": "西部数据",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043980.html",
-      "price": 637.39,
+      "price": 599.72,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "闪购特价"
     },
     {
       "id": "100098264480",
@@ -153,7 +153,7 @@
       "brand": "三星",
       "capacity": "4TB",
       "url": "https://item.jd.com/100098264480.html",
-      "price": 3130.25,
+      "price": 3175.88,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
