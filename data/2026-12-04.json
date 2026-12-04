@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "timestamp": "2026-12-04T02:50:07.874974",
+  "timestamp": "2026-12-04T20:16:17.616459",
   "source": "simulated",
   "products": [
     {
@@ -10,10 +10,10 @@
       "brand": "西部数据",
       "capacity": "4TB",
       "url": "https://item.jd.com/100012043938.html",
-      "price": 622.56,
-      "original_price": 725.06,
+      "price": 615.28,
+      "original_price": 745.44,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 18.8,
       "promotion": null
     },
     {
@@ -23,9 +23,9 @@
       "brand": "西部数据",
       "capacity": "2TB",
       "url": "https://item.jd.com/100008915038.html",
-      "price": null,
+      "price": 369.23,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null,
       "promotion": null
     },
@@ -36,8 +36,8 @@
       "brand": "西部数据",
       "capacity": "6TB",
       "url": "https://item.jd.com/100012043934.html",
-      "price": 935.77,
-      "original_price": 1056.85,
+      "price": 957.09,
+      "original_price": 1077.78,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -49,11 +49,11 @@
       "brand": "西部数据",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264478.html",
-      "price": 1315.64,
-      "original_price": 1609.18,
+      "price": 1346.47,
+      "original_price": 1726.47,
       "in_stock": true,
       "coupon": null,
-      "promotion": "满减活动"
+      "promotion": null
     },
     {
       "id": "100012345678",
@@ -62,8 +62,8 @@
       "brand": "西部数据",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345678.html",
-      "price": 2622.72,
-      "original_price": 3202.77,
+      "price": 2676.59,
+      "original_price": null,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -75,8 +75,8 @@
       "brand": "希捷",
       "capacity": "4TB",
       "url": "https://item.jd.com/100008915050.html",
-      "price": 693.07,
-      "original_price": 768.27,
+      "price": 683.34,
+      "original_price": 756.75,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -88,11 +88,11 @@
       "brand": "希捷",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264479.html",
-      "price": 1488.02,
+      "price": 1586.53,
       "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": null
+      "coupon": 30.58,
+      "promotion": "满减活动"
     },
     {
       "id": "100012345679",
@@ -101,9 +101,9 @@
       "brand": "希捷",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345679.html",
-      "price": null,
+      "price": 2938.12,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null,
       "promotion": null
     },
@@ -114,8 +114,8 @@
       "brand": "三星",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043960.html",
-      "price": 821.57,
-      "original_price": 944.79,
+      "price": 874.3,
+      "original_price": 1007.13,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -127,11 +127,11 @@
       "brand": "三星",
       "capacity": "2TB",
       "url": "https://item.jd.com/100012043962.html",
-      "price": 1544.65,
-      "original_price": null,
+      "price": 1633.61,
+      "original_price": 1900.63,
       "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "满减活动"
     },
     {
       "id": "100012043980",
@@ -140,10 +140,10 @@
       "brand": "西部数据",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043980.html",
-      "price": 626.47,
-      "original_price": 702.5,
+      "price": 606.32,
+      "original_price": 700.23,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 17.19,
       "promotion": null
     },
     {
@@ -153,7 +153,7 @@
       "brand": "三星",
       "capacity": "4TB",
       "url": "https://item.jd.com/100098264480.html",
-      "price": 3066.96,
+      "price": 3201.59,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
