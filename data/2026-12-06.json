@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "timestamp": "2026-12-06T09:50:46.791010",
+  "timestamp": "2026-12-06T19:50:31.418960",
   "source": "simulated",
   "products": [
     {
@@ -10,10 +10,10 @@
       "brand": "西部数据",
       "capacity": "4TB",
       "url": "https://item.jd.com/100012043938.html",
-      "price": 665.67,
-      "original_price": 810.05,
+      "price": 612.39,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 16.54,
       "promotion": null
     },
     {
@@ -23,11 +23,11 @@
       "brand": "西部数据",
       "capacity": "2TB",
       "url": "https://item.jd.com/100008915038.html",
-      "price": 359.88,
-      "original_price": 448.55,
+      "price": 385.65,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": "满减活动"
+      "coupon": 11.21,
+      "promotion": null
     },
     {
       "id": "100012043934",
@@ -36,8 +36,8 @@
       "brand": "西部数据",
       "capacity": "6TB",
       "url": "https://item.jd.com/100012043934.html",
-      "price": 926.96,
-      "original_price": 1105.23,
+      "price": 923.7,
+      "original_price": null,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -49,11 +49,11 @@
       "brand": "西部数据",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264478.html",
-      "price": 1437.88,
-      "original_price": 1820.31,
+      "price": 1359.29,
+      "original_price": 1745.13,
       "in_stock": true,
-      "coupon": 44.62,
-      "promotion": "限时折扣"
+      "coupon": null,
+      "promotion": null
     },
     {
       "id": "100012345678",
@@ -62,9 +62,9 @@
       "brand": "西部数据",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345678.html",
-      "price": null,
-      "original_price": null,
-      "in_stock": false,
+      "price": 2601.7,
+      "original_price": 3139.29,
+      "in_stock": true,
       "coupon": null,
       "promotion": null
     },
@@ -75,7 +75,7 @@
       "brand": "希捷",
       "capacity": "4TB",
       "url": "https://item.jd.com/100008915050.html",
-      "price": 677.57,
+      "price": 697.97,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
@@ -88,8 +88,8 @@
       "brand": "希捷",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264479.html",
-      "price": 1442.49,
-      "original_price": 1757.69,
+      "price": 1477.06,
+      "original_price": null,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -101,11 +101,11 @@
       "brand": "希捷",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345679.html",
-      "price": 2986.35,
+      "price": 3008.46,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "满减活动"
     },
     {
       "id": "100012043960",
@@ -114,11 +114,11 @@
       "brand": "三星",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043960.html",
-      "price": 866.33,
-      "original_price": 1080.14,
+      "price": 818.04,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": "会员专享价"
+      "coupon": 17.92,
+      "promotion": null
     },
     {
       "id": "100012043962",
@@ -127,10 +127,10 @@
       "brand": "三星",
       "capacity": "2TB",
       "url": "https://item.jd.com/100012043962.html",
-      "price": 1668.77,
-      "original_price": 2075.55,
+      "price": 1604.54,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 47.22,
       "promotion": null
     },
     {
@@ -140,10 +140,10 @@
       "brand": "西部数据",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043980.html",
-      "price": 568.84,
-      "original_price": null,
+      "price": 612.3,
+      "original_price": 795.17,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 44.07,
       "promotion": null
     },
     {
@@ -153,7 +153,7 @@
       "brand": "三星",
       "capacity": "4TB",
       "url": "https://item.jd.com/100098264480.html",
-      "price": 3298.31,
+      "price": 3062.82,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
