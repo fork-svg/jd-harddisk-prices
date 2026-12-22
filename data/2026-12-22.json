@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "timestamp": "2026-12-22T08:26:29.269827",
+  "timestamp": "2026-12-22T18:43:43.688023",
   "source": "simulated",
   "products": [
     {
@@ -10,7 +10,7 @@
       "brand": "西部数据",
       "capacity": "4TB",
       "url": "https://item.jd.com/100012043938.html",
-      "price": 690.72,
+      "price": 610.23,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
@@ -23,10 +23,10 @@
       "brand": "西部数据",
       "capacity": "2TB",
       "url": "https://item.jd.com/100008915038.html",
-      "price": 361.22,
-      "original_price": 432.92,
+      "price": 382.86,
+      "original_price": 493.8,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 29.82,
       "promotion": null
     },
     {
@@ -36,11 +36,11 @@
       "brand": "西部数据",
       "capacity": "6TB",
       "url": "https://item.jd.com/100012043934.html",
-      "price": null,
+      "price": 951.27,
       "original_price": null,
-      "in_stock": false,
-      "coupon": null,
-      "promotion": null
+      "in_stock": true,
+      "coupon": 33.46,
+      "promotion": "满减活动"
     },
     {
       "id": "100098264478",
@@ -49,8 +49,8 @@
       "brand": "西部数据",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264478.html",
-      "price": 1397.13,
-      "original_price": 1587.58,
+      "price": 1314.57,
+      "original_price": null,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -62,10 +62,10 @@
       "brand": "西部数据",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345678.html",
-      "price": 2816.86,
+      "price": 2778.04,
       "original_price": null,
       "in_stock": true,
-      "coupon": 11.34,
+      "coupon": null,
       "promotion": null
     },
     {
@@ -75,10 +75,10 @@
       "brand": "希捷",
       "capacity": "4TB",
       "url": "https://item.jd.com/100008915050.html",
-      "price": 664.85,
-      "original_price": null,
+      "price": 693.24,
+      "original_price": 863.82,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 28.28,
       "promotion": null
     },
     {
@@ -88,8 +88,8 @@
       "brand": "希捷",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264479.html",
-      "price": 1581.64,
-      "original_price": null,
+      "price": 1471.53,
+      "original_price": 1641.18,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -101,7 +101,7 @@
       "brand": "希捷",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345679.html",
-      "price": 3017.12,
+      "price": 3016.94,
       "original_price": null,
       "in_stock": true,
       "coupon": null,
@@ -114,10 +114,10 @@
       "brand": "三星",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043960.html",
-      "price": 856.44,
-      "original_price": null,
+      "price": 848.44,
+      "original_price": 1069.42,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 32.27,
       "promotion": null
     },
     {
@@ -127,9 +127,9 @@
       "brand": "三星",
       "capacity": "2TB",
       "url": "https://item.jd.com/100012043962.html",
-      "price": null,
+      "price": 1519.38,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null,
       "promotion": null
     },
@@ -140,11 +140,11 @@
       "brand": "西部数据",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043980.html",
-      "price": 560.18,
+      "price": 568.56,
       "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": null
+      "coupon": 27.81,
+      "promotion": "限时折扣"
     },
     {
       "id": "100098264480",
@@ -153,11 +153,11 @@
       "brand": "三星",
       "capacity": "4TB",
       "url": "https://item.jd.com/100098264480.html",
-      "price": 3010.48,
-      "original_price": 3738.65,
+      "price": 3268.61,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": null
+      "coupon": 16.64,
+      "promotion": "满减活动"
     }
   ]
 }
