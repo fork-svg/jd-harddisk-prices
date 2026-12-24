@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "timestamp": "2026-12-24T08:16:13.502220",
+  "timestamp": "2026-12-24T18:16:29.765264",
   "source": "simulated",
   "products": [
     {
@@ -10,8 +10,8 @@
       "brand": "西部数据",
       "capacity": "4TB",
       "url": "https://item.jd.com/100012043938.html",
-      "price": 681.4,
-      "original_price": 851.43,
+      "price": 690.35,
+      "original_price": null,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -23,10 +23,10 @@
       "brand": "西部数据",
       "capacity": "2TB",
       "url": "https://item.jd.com/100008915038.html",
-      "price": 379.25,
-      "original_price": 419.24,
+      "price": 369.78,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
+      "coupon": 32.36,
       "promotion": null
     },
     {
@@ -36,8 +36,8 @@
       "brand": "西部数据",
       "capacity": "6TB",
       "url": "https://item.jd.com/100012043934.html",
-      "price": 924.7,
-      "original_price": 1092.6,
+      "price": 971.78,
+      "original_price": 1086.49,
       "in_stock": true,
       "coupon": null,
       "promotion": null
@@ -49,11 +49,11 @@
       "brand": "西部数据",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264478.html",
-      "price": 1420.27,
-      "original_price": null,
+      "price": 1406.83,
+      "original_price": 1787.12,
       "in_stock": true,
       "coupon": null,
-      "promotion": "满减活动"
+      "promotion": null
     },
     {
       "id": "100012345678",
@@ -62,11 +62,11 @@
       "brand": "西部数据",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345678.html",
-      "price": 2663.2,
-      "original_price": null,
+      "price": 2776.62,
+      "original_price": 3323.84,
       "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "闪购特价"
     },
     {
       "id": "100008915050",
@@ -75,9 +75,9 @@
       "brand": "希捷",
       "capacity": "4TB",
       "url": "https://item.jd.com/100008915050.html",
-      "price": 679.26,
-      "original_price": 833.03,
-      "in_stock": true,
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
       "coupon": null,
       "promotion": null
     },
@@ -88,11 +88,11 @@
       "brand": "希捷",
       "capacity": "8TB",
       "url": "https://item.jd.com/100098264479.html",
-      "price": 1456.76,
-      "original_price": null,
+      "price": 1484.6,
+      "original_price": 1722.01,
       "in_stock": true,
       "coupon": null,
-      "promotion": "限时折扣"
+      "promotion": null
     },
     {
       "id": "100012345679",
@@ -101,10 +101,10 @@
       "brand": "希捷",
       "capacity": "16TB",
       "url": "https://item.jd.com/100012345679.html",
-      "price": 2904.08,
-      "original_price": 3432.98,
+      "price": 3010.46,
+      "original_price": 3881.66,
       "in_stock": true,
-      "coupon": 48.03,
+      "coupon": null,
       "promotion": null
     },
     {
@@ -114,11 +114,11 @@
       "brand": "三星",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043960.html",
-      "price": 863.34,
-      "original_price": 1117.17,
+      "price": 880.76,
+      "original_price": 1087.19,
       "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "限时折扣"
     },
     {
       "id": "100012043962",
@@ -127,9 +127,9 @@
       "brand": "三星",
       "capacity": "2TB",
       "url": "https://item.jd.com/100012043962.html",
-      "price": 1528.99,
-      "original_price": 1918.42,
-      "in_stock": true,
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
       "coupon": null,
       "promotion": null
     },
@@ -140,11 +140,11 @@
       "brand": "西部数据",
       "capacity": "1TB",
       "url": "https://item.jd.com/100012043980.html",
-      "price": 585.87,
-      "original_price": 670.92,
+      "price": 621.14,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null,
-      "promotion": null
+      "coupon": 30.87,
+      "promotion": "限时折扣"
     },
     {
       "id": "100098264480",
@@ -153,11 +153,11 @@
       "brand": "三星",
       "capacity": "4TB",
       "url": "https://item.jd.com/100098264480.html",
-      "price": null,
-      "original_price": null,
-      "in_stock": false,
+      "price": 3112.47,
+      "original_price": 3590.47,
+      "in_stock": true,
       "coupon": null,
-      "promotion": null
+      "promotion": "满减活动"
     }
   ]
 }
